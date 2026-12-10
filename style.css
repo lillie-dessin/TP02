@@ -1,0 +1,543 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+main{
+    width: 90%;
+    margin: 10px auto;
+    background-color: rgba(133, 26, 10, 0.799);
+    border-radius: 8px;
+
+}
+#cont-grid{
+    display: grid;
+      grid-template-columns: 15% 85%;
+    grid-template-rows: 70px 900px 2100px 2600px 650px 150px;
+    grid-template-areas:
+    "header header "
+    "nav description"
+    "nav histoire"
+    "nav personnages"
+    "nav prix"
+    "footer footer"
+   ;
+}
+/* Le header et ses acompagnateur */
+header{
+    grid-area: header;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+
+}
+h1{
+     font-family: "Rye", serif;
+     font-size: 40px;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(139, 0, 0);
+  text-align: center;
+}
+p{
+     font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-size: 14px;
+}
+nav{
+    grid-area: nav;
+    background-color: rgba(59, 12, 12, 0.86);
+      display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px;
+    
+}
+/* position sticky */
+#pri{
+    position: sticky;
+    top: 150px;
+}
+#per{
+    position: sticky;
+    top: 120px;
+}
+#his{
+    position: sticky;
+    top: 90px;
+}
+#des{
+    position: sticky;
+    top:60px ;
+}
+
+
+
+
+
+
+
+
+/* Premiere section la Description  */
+h3{
+     font-family: "Rye", serif;
+     font-size: 30px;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(18, 1, 1);
+  text-align: center;
+}
+#description{
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    grid-area: description;
+    border-bottom: 2px solid rgb(32, 5, 5);
+
+}
+#cont-descrip-p{
+    /* background-color: aqua; */
+      display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+}
+#cont-descrip-h3{
+    width: 100%;
+    margin-right: 80px;
+}
+.style-descrip-p{
+    background-color: rgba(187, 120, 101, 0.904);
+    border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    margin: 10px;
+    height: 380px;
+}
+.style-descrip-p p{
+    width: 90%;
+    margin: 10px;
+}
+#video{
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+      background-color: rgba(187, 120, 101, 0.904);
+    border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    padding: 10px;
+}
+iframe{
+    border: 2px solid rgb(145, 58, 58);
+    margin-left: 80px;
+}
+#video p{
+     font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-size: 24px;
+}
+
+
+
+
+/* Histoire + Galerie */
+
+
+#histoire{
+    /* background-color: aqua; */
+     display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    grid-area: histoire;
+    border-bottom: 2px solid rgb(32, 5, 5);
+   
+}
+h4{
+     font-family: "Rye", serif;
+     font-size: 20px;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(18, 1, 1);
+  text-align: center;
+}
+.cont-2-chap{
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#cont-chap6-p{
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+}
+.style-chap6-p{
+    background-color:  rgba(187, 120, 101, 0.904);
+    border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    border-radius: 8px;
+     margin: 10px;
+      display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+.style-chap6-p p{
+    padding: 10px;
+}
+.style-chap1-2-3-4{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+.style-chap1-2-3-4-p{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    background-color:  rgba(187, 120, 101, 0.904);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    border-radius: 8px;
+    border: 2px solid rgb(145, 58, 58);
+     margin: 10px;
+     padding: 5px;
+   
+}
+#cont-chap1-p{
+    height: 190px;
+    width: 95%;
+}
+#cont-chap2-p{
+    height: 190px;
+    width: 95%;
+ 
+}
+#cont-chap4-p{
+    width: 95%;
+    height: 300px;
+     padding: 5px;
+
+}
+#cont-chap3-p{
+    width: 95%;
+    height: 300px;
+}
+#cont-chap5-p{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    background-color:  rgba(187, 120, 101, 0.904);
+    border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    border-radius: 8px;
+     margin: 10px;
+     padding: 10px;
+}
+#cont-chap5 h4{
+   text-align: center;
+}
+#cont-chap6 h4{
+   text-align: center;
+}
+
+/* La galerie photo */
+#galerie-photo-ville{
+    background-color:  rgba(187, 120, 101, 0.904);
+    border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    padding: 10px;
+     display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+.style-row-photo{
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#galerie-photo-ville img{
+    width: 350px;
+    height: 200px;
+    border: 2px solid rgb(145, 58, 58);
+}
+#galerie-photo-ville img:hover{
+    transform: scale(2)rotate(360deg);
+    cursor: pointer;
+    transition: transform 1s;
+}
+figcaption{
+   
+   font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-size: 14px;
+    text-align: center;
+
+}
+
+/* les personnage */
+#personnages{
+    grid-area: personnages;
+    border-bottom: 2px solid rgb(32, 5, 5);
+
+}
+
+
+
+
+/* Le tableau*/
+
+table{
+    margin-top: 20px;
+    padding: 10px;
+    background-color: rgba(187, 120, 101, 0.904);
+    border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    width: 70%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+caption{
+     font-family: "Rye", serif;
+     font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(18, 1, 1);
+  text-align: center;
+}
+th{
+     background-color: rgb(77, 17, 3);
+    padding: 10px;
+    text-align: left;
+       font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-size: 14px;
+  color: #f3f3f3;
+
+}
+tbody tr:nth-child(even){
+    background-color: rgba(161, 102, 85, 0.904);
+}
+tr{
+    border: 1px solid rgb(40, 1, 1);
+    margin-left: 10px;
+}
+td{
+    border: 1px solid rgb(40, 1, 1);
+}
+tfoot td{
+    background-color:rgb(77, 17, 3);
+    text-align: right;
+    border-bottom: 0;
+    color: #f3f3f3;
+     font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-size: 12px;
+
+}
+#arthur{
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#cont-arthur-p{
+    margin-top: 30px;
+    background-color: rgba(161, 102, 85, 0.904);
+        border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    width: 70%;
+}
+#protaginiste img{
+    width: 300px;
+}
+#john{
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#cont-john-p{
+      margin-top: 30px;
+    background-color: rgba(161, 102, 85, 0.904);
+        border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    width: 70%;
+}
+#perso-secondaire img{
+    width: 300px;
+   padding: 10px;
+
+
+}
+.img-paire-3{
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#perso-secondaire{
+    margin-top: 40px;
+    margin-left: 210px;
+    background-color:  rgba(187, 120, 101, 0.904);
+    border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    padding: 10px;
+     display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    width: 70%;
+}
+#perso-secondaire img:hover {
+       transform: scale(2)rotate(720deg);
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+
+
+
+
+
+
+
+
+
+/* les prix */
+
+#prix{
+    grid-area: prix;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#cont-prix-p{
+     background-color:  rgba(187, 120, 101, 0.904);
+    border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    padding: 10px;
+    width: 70%;
+     display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    margin-left:140px ;
+
+}
+#cont-prix-p p{
+    padding: 10px;
+
+}
+
+
+.formulaire-contact{
+    background-color:rgba(187, 120, 101, 0.904);
+     border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+    width: 70%;
+    margin-right: 80px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 6px rgba(62, 62, 62, 0.86);
+}
+.champ{
+    margin-bottom: 10px;
+}
+label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-size: 14px;
+}
+input, select, textarea{
+padding: 6px;
+}
+input:focus,select:focus,textarea:focus{
+    outline: none;
+    border: 2px solid rgb(255, 0, 0);
+}
+button{
+    width: 100%;
+    padding: 8px;
+    background-color : rgba(228, 152, 131, 0.904);
+     border: 2px solid rgb(145, 58, 58);
+    box-shadow: 2px 2px 4px rgba(22, 11, 11, 0.438);
+     font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-size: 14px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+
+}
+button:hover{
+    background-color: rgb(255, 215, 215);  
+}
+
+
+
+
+
+
+
+/* ´les references */
+footer{
+    grid-area: footer;
+     display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+}
+footer h3{
+      font-family: "Rye", serif;
+     font-size: 40px;
+  font-weight: 400;
+  color: #b30202;
+}
+.reseaux{
+    /* background-color: rgb(103, 73, 29); */
+    padding: 5px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 30px;
+   }
